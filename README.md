@@ -17,6 +17,13 @@ cp -r claude-skill-seek-jobs/skills/seek-jobs ~/.claude/skills/seek-jobs
 
 Then set the token where Claude Code runs: `export APIFY_TOKEN=<token from Apify Console > Settings > API & Integrations>`.
 
+## Install as a Claude Code plugin
+
+```text
+/plugin marketplace add krammer0/claude-skill-seek-jobs
+/plugin install seek-jobs@claude-skill-seek-jobs
+```
+
 ## Try it
 
 ```text

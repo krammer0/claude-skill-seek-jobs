@@ -1,0 +1,20 @@
+{
+  "name": "seek-jobs",
+  "displayName": "SEEK Jobs",
+  "version": "1.0.0",
+  "description": "SEEK job listings in Australia and New Zealand, with salary and full description. Via Apify.",
+  "author": {
+    "name": "krammer0",
+    "url": "https://github.com/krammer0"
+  },
+  "homepage": "https://github.com/krammer0/claude-skill-seek-jobs",
+  "repository": "https://github.com/krammer0/claude-skill-seek-jobs",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "job-search",
+    "seek",
+    "scraper",
+    "apify"
+  ]
+}

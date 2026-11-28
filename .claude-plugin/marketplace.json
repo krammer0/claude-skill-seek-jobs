@@ -1,0 +1,16 @@
+{
+  "name": "claude-skill-seek-jobs",
+  "description": "SEEK job listings in Australia and New Zealand, with salary and full description. Via Apify.",
+  "owner": {
+    "name": "krammer0",
+    "url": "https://github.com/krammer0"
+  },
+  "plugins": [
+    {
+      "name": "seek-jobs",
+      "displayName": "SEEK Jobs",
+      "source": "./",
+      "description": "SEEK job listings in Australia and New Zealand, with salary and full description. Via Apify."
+    }
+  ]
+}
